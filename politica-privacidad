@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background: #f4f6f9;
+      color: #333;
+    }
+    header {
+      background: #1877f2;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    main {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+      color: #1877f2;
+    }
+    footer {
+      text-align: center;
+      font-size: 14px;
+      padding: 15px;
+      background: #f1f1f1;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Política de Privacidad</h1>
+    <p>Última actualización: 01 de septiembre de 2025</p>
+  </header>
+
+  <main>
+    <h2>1. Información que recopilamos</h2>
+    <p>
+      Esta aplicación (“la App”) puede solicitar acceso a la siguiente información de Facebook:
+    </p>
+    <ul>
+      <li>Nombre de las páginas administradas.</li>
+      <li>ID de las páginas.</li>
+      <li>Imagen de perfil de las páginas.</li>
+    </ul>
+
+    <h2>2. Uso de la información</h2>
+    <p>
+      La información obtenida a través de la API de Facebook se utiliza exclusivamente para:
+    </p>
+    <ul>
+      <li>Mostrar al usuario las páginas de Facebook que administra.</li>
+      <li>Mejorar la experiencia de uso dentro de la App.</li>
+    </ul>
+    <p>
+      En ningún caso se venderán, compartirán o transferirán los datos a terceros.
+    </p>
+
+    <h2>3. Almacenamiento de datos</h2>
+    <p>
+      La App no guarda datos sensibles en servidores propios. Toda la información se maneja temporalmente durante el uso de la aplicación y se elimina al cerrar sesión.
+    </p>
+
+    <h2>4. Derechos del usuario</h2>
+    <p>
+      El usuario puede en cualquier momento:
+    </p>
+    <ul>
+      <li>Revocar los permisos desde la <a href="https://www.facebook.com/settings/?tab=business_tools" target="_blank">configuración de Facebook</a>.</li>
+      <li>Eliminar los datos asociados cerrando sesión en la App.</li>
+    </ul>
+
+    <h2>5. Seguridad</h2>
+    <p>
+      Implementamos medidas razonables para proteger los datos durante su uso, evitando accesos no autorizados.
+    </p>
+
+    <h2>6. Cambios en esta política</h2>
+    <p>
+      Nos reservamos el derecho de modificar esta Política de Privacidad en cualquier momento. Los cambios serán publicados en esta misma página.
+    </p>
+
+    <h2>7. Contacto</h2>
+    <p>
+      Si tienes preguntas sobre esta política o el uso de tus datos, puedes contactarnos en:<br>
+      📧 <a href="mailto:tu-correo@ejemplo.com">tu-correo@ejemplo.com</a>
+    </p>
+  </main>
+
+  <footer>
+    &copy; 2025 Tu App. Todos los derechos reservados.
+  </footer>
+</body>
+</html>
